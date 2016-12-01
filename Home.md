@@ -1,0 +1,2 @@
+Welcome to the EmergingTechnologiesProject wiki!
+We have created a single page, blogging application in Golang, Angular JS and MongoDB. The website allows for the basic CRUD operations in terms of blog posts, posting comments and user registration and login authentication.
